@@ -7,42 +7,41 @@
 ### Abstract
 
 ZGFT (Ziqi Geometry Field Theory) proposes a framework based on discrete
-spacetime, finite differences, and complex stretch variables. This repository
-includes the v4.8 Chinese and English manuscripts and a v4.9 text edition,
-covering a proposed gravitational field equation, comparisons across three
-gravitational regimes, and a multi-term nuclear potential with simplex-fitted
-deuteron-related calculations. Numerical results are claims of the proposed
-model and have not been independently validated.
+spacetime and a complex stretch matrix. The current V5 edition compares its
+gravitational field with general relativity across different regimes and
+describes nuclear, tensor, and spin-coupling forces within the same matrix
+framework. Earlier files are retained for version history. The theory and
+numerical results are claims of the proposed model and have not been
+independently validated.
 
-**Keywords:** discrete spacetime; finite differences; complex stretch
-variables; gravitational field equation; gravitational regimes; nuclear
-potential; deuteron
+**Keywords:** discrete spacetime; complex stretch matrix; finite differences;
+gravity; comparison with general relativity; nuclear force; tensor force;
+spin coupling
 
 ## Contents
 
 | File | Description |
 |---|---|
 | `README.md` | Chinese README |
-| `ZGFT_CN.tex` | v4.8 Chinese manuscript |
-| `ZGFT_EN.tex` | v4.8 English manuscript |
-| `ZGFT_文字版.txt` | v4.9 text edition |
-| `ZG_治梓琪几何_引论_在四维形上N_a或许为a.pdf` | Chinese paper (PDF) |
-| `ZG_治梓琪几何_引论_在四维形上N_a或许为a (1).pdf` | Additional Chinese paper (PDF) |
-| `ZG_治梓琪几何_引论_在四维形上N_a或许为a (3).pdf` | New paper PDF |
-| `ZG_治梓琪几何_引论_在四维形上N_a或许为a (2).pdf` | Additional paper PDF |
-| `ZGFT_引力三区.py` | Gravitational-regime calculation and plotting script |
-| `ZGFT_引力三区对比.png` | Gravitational-regime comparison figure |
-| `ZGFT_单纯形.py` | Simplex fitting script for nuclear-potential parameters |
+| `releases/v5/ZGFT_CN.tex`, `releases/v5/ZGFT_EN.tex` | V5 Chinese and English manuscripts |
+| `releases/v5/ZGFT.pdf`, `releases/v5/ZGFT_EN.pdf` | V5 Chinese and English paper PDFs (the English PDF is named `ZGFT.E N.pdf` on Zenodo) |
+| `releases/v5/ZGFT_引力三区.py` | V5 gravitational-regime calculation script |
+| `releases/v5/ZGFT_对比图.py` | V5 data-comparison plotting script |
+| `releases/v5/ZGFT_引力三区对比.png`, `releases/v5/ZGFT_数据对比图.png` | V5 paper figures |
+| `ZGFT_CN.tex`, `ZGFT_EN.tex` | v4.8 Chinese and English manuscripts (historical) |
+| `ZGFT_文字版.txt` | v4.9 text edition (historical) |
+| `ZG_治梓琪几何_引论_在四维形上N_a或许为a (2).pdf` | v4.9 Chinese paper PDF (historical) |
+| `ZG_治梓琪几何_引论_在四维形上N_a或许为a (3).pdf` | v4.8 Chinese paper PDF (historical) |
+| `ZGFT_引力三区.py`, `ZGFT_引力三区对比.png` | v4.9 gravitational-regime script and figure (historical) |
+| `ZGFT_单纯形.py` | v4.9 nuclear-parameter fitting script (historical) |
 | `证明_验证报告.md` | Chinese numerical verification report |
 | `Verification_Report.md` | English translation of the numerical verification report |
-| `ZGFT_检测.py` | Checks scales, nuclear potential, and deuteron binding |
-| `ZGFT_检测.png` | Output figure |
-| `ZGFT_求解.py` | Solver script |
-| `ZGFT_自旋.py` | Spin-related script |
+| `ZGFT_检测.py`, `ZGFT_检测.png`, `ZGFT_求解.py`, `ZGFT_自旋.py` | v4.5 scripts and figure (historical) |
 
-## Core equations
+## Earlier v4.5 model notes
 
-The framework uses forward finite differences:
+The following equations and results describe the earlier v4.5 model, not V5.
+Its microscopic forward differences were:
 
     Δ₊f(x)  = (f(x+a) − f(x)) / a
     Δ₊₊f(x) = (f(x+2a) − 2f(x+a) + f(x)) / a²
@@ -62,9 +61,9 @@ The proposed nuclear potential is
 
     W ≈ 2070 MeV ,  W₁ ≈ 927 MeV ,  k⁴a = 0.5 fm
 
-## Verification
+## Earlier v4.5 numerical checks
 
-`ZGFT_检测.py` checks:
+The historical `ZGFT_检测.py` checked:
 
 - **Scale:** \(k^4 a_\mathrm{Planck} = 0.5\ \mathrm{fm}\) requires
   \(k^4 \approx 3.09 \times 10^{19}\).
@@ -77,20 +76,22 @@ The comparison curve uses the Malfliet–Tjon potential
 (\(V_R = 1438.7228\ \mathrm{MeV\,fm}\), \(\mu_R = 3.11\ \mathrm{fm}^{-1}\),
 \(V_A = 626.8932\ \mathrm{MeV\,fm}\), \(\mu_A = 1.550\ \mathrm{fm}^{-1}\)).
 
-## Known limitations
+## Earlier v4.5 model limitations
 
-- Spin is not implemented, so the singlet channel cannot be produced
+- Spin was not implemented in v4.5, so its singlet channel could not be produced
   (the stated experimental values are \(a_s = -23.7\ \mathrm{fm}\) and
   \(a_t = +5.42\ \mathrm{fm}\)).
-- The model's deuteron radius is about 8% larger than the experimental value.
-- The weak force has not yet been formulated.
+- Its deuteron radius was about 8% larger than the experimental value.
+- The weak force was not included in that version.
 
 ## Build
 
-Compile either manuscript with XeLaTeX:
+Compile the current V5 manuscripts from `releases/v5/`:
 
     xelatex ZGFT_CN.tex
     xelatex ZGFT_EN.tex
+
+The root-level TeX files are archived earlier versions.
 
 ## License
 
@@ -100,7 +101,8 @@ CC BY 4.0
 
 | Version | Description | DOI |
 |---|---|---|
-| **v4.9 (new, 2026-11-28)** | Current release | [10.5281/zenodo.24615368](https://doi.org/10.5281/zenodo.24615368) |
+| **V5 (current, 2026-12-03)** | Current release | [10.5281/zenodo.24774866](https://doi.org/10.5281/zenodo.24774866) |
+| **v4.9 (previous, 2026-11-28)** | Earlier release | [10.5281/zenodo.24615368](https://doi.org/10.5281/zenodo.24615368) |
 | **v4.5 (previous, 2026-11-22)** | Earlier release | [10.5281/zenodo.24433229](https://doi.org/10.5281/zenodo.24433229) |
 
 **Concept DOI (for citing this project and its latest version):** [10.5281/zenodo.23914598](https://doi.org/10.5281/zenodo.23914598)
