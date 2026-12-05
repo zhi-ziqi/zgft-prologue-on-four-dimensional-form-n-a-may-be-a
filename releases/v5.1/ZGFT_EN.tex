@@ -1,0 +1,305 @@
+\documentclass[UTF8]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{bm}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\title{\textbf{ZGFT (Ziqi Geometry Field Theory) Introduction: On the Four-Dimensional Form, N+a May Be a}}
+\author{Ziqi Zhi}
+\date{v5}
+
+\begin{document}
+\maketitle
+
+\section{Definitions}
+
+Oh, by the way, because of possible rendering errors of the language, all \(\mathbf{k}\) below are in bold; if \(\mathbf{k}\) carries a suffix or a power subscript, then it is in white body. Bold \(\mathbf{k}\) is a vector.
+
+\begin{equation}
+\Delta_+ f(x)=\frac{f(x+a)-f(x)}{a}
+\end{equation}
+(This is microscopic; if it is macroscopic, then this and all the following are central differences.)
+
+At the same time, this formula and all the following default to \(c=1\).
+
+\begin{equation}
+\Delta_{++}(x)=\frac{f(x+2a)-2f(x+a)+f(x)}{a^2}
+\end{equation}
+
+\begin{equation}
+\Delta_{2x+}f(x,y)=\frac{f(x+a,y)-f(x,y)}{a}
+\end{equation}
+
+\(\Delta_{2y+}\) is the same, and \(\Delta_{2x++}\) and so on are omitted.
+
+\(\sum f(x)a\) is a discrete integral; the first and second laws of calculus still hold.
+
+When \(a\to 0\), it degenerates into traditional calculus.
+
+Physically it is impossible for it to take 0; the minimum distance can only be the Planck distance, since this is the smallest meaningful place.
+
+On the four-dimensional form \(N+a\) may be \(a\). Therefore there is no boundary: for example on a sphere, walking a little more than one turn just returns to the starting point, and spacetime as four-dimensional is more complicated, so there is no boundary.
+
+\section{ZGFT Part}
+
+\subsection{Discrete variables}
+
+Define \(\mathbf{k}\) (the discrete variable): \(k_x\) is the change of \(a\) on the \(x\) axis, \(k_y\) on the \(y\) axis. \(k_j\in\mathbb{C}\), where \(j=(x,y,\dots)\).
+
+\(\mathbf{k}^4\) is the combined change of \(\mathbf{k}\) in the four directions and can replace the four directions directly.
+
+\(\mathbf{k}^4\) can be written as a matrix. Assume
+
+\begin{align*}
+k_x &= 6+5k_y+2k_z\\
+k_y &= 3+5k_t\\
+k_z &= 2\\
+k_t &= 1
+\end{align*}
+
+\begin{equation}
+\mathbf{k}^4=
+\begin{pmatrix}
+6 & 5 & 2 & 0\\
+0 & 3 & 0 & 5\\
+0 & 0 & 2 & 0\\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\end{equation}
+
+Let it be stated once more: in the first column, first row, the \(6\) does not mean \(k_x\) times \(6\) but \(k_x=6\). The diagonal entries give the \(k\) values; the off-diagonal entries express their couplings by column. Other rows are the same.
+
+The small volume of a region is \(a^3\); if time is counted, multiply by \(a_tc\). \(a_t\) is generally the Planck time.
+
+Its two-dimensional Pythagorean law is
+
+\begin{equation}
+S^2=\operatorname{Re}\left[\left(\sum_{n}^{x_1}k_{xn}a\right)^2+\left(\sum_{n}^{y_1}k_{yn}a\right)^2\right]
+\end{equation}
+
+Both sides are real; \(x_1\) and \(y_1\) are the total distances. One may apply \(\Delta_+\) to both sides.
+
+The minimum distance between two points is \(a\); the minimum volume and area are \(a^3\) and \(a^2\).
+
+\subsection{Gravity}
+
+\begin{equation}
+\Delta_{++}(Z)=\sum_{n=1}^{i}h_n\cdot\mathbf{k}^4_n\otimes\sigma\cdot a^4=C
+\end{equation}
+
+Here \(C\) is the gravitational field (m\(^4\)). The source may have spin.
+The absence of absolute-value signs on \(\mathbf{k}^4_n\) reflects the default presence of real and imaginary parts.
+
+The \(Z\) above is detailed in Chapter 3.
+
+Note that the result of this expression is almost identical to the Einstein field equation, because it also describes spacetime curvature in the discrete setting.
+
+\begin{equation}
+h_n=\frac{\chi\rho_n}{b},\qquad b=\Delta_{++}\left(\frac{x^2}{2}\right)=1\ (1/L^2)
+\end{equation}
+
+\(\rho_n\) is the energy density at \(n\), taken as a forward difference in space.
+
+Here \(\rho\) denotes the energy density.
+
+A small change of mass causes a small change of the discrete variable of spacetime, which in turn affects spacetime.
+
+The dimensions of the left and right sides are the same.
+
+On the right-hand side, \(\chi=8\pi G/c^4\).
+
+\begin{equation}
+s^2\nabla^2(\mathbf{k})=\frac{\Delta_{2++}(\mathbf{k})}{\Delta_{2+t^2}}
+\end{equation}
+
+\(s\) is the dimensionless propagation-speed constant of \(\mathbf{k}\); the theory treats \(\mathbf{k}\) as a wave, which is also a kind of field variation.
+
+Since \(c=1\), the second time derivative on the right may also be turned into a spatial one.
+
+Its meaning: if \(\mathbf{k}\) changes slightly, its propagation in time proceeds along \(x\), \(y\), \(z\) at the propagation speed.
+
+Since \(\mathbf{k}\) is dimensionless, the two sides have the same dimension.
+
+If \(\mathbf{k}\) is complex, write it in exponential form.
+
+\(\mathbf{k}^4a^3(ca_t)\): after computing the rate of change, take the small volume of a place, and because of \(a_t\) this counts a four-dimensional figure (\(c=1\), space and time are equivalent).
+
+\section{Z Space (Z is named with the first letter of my name)}
+
+We imagine that everything on the \(x\), \(y\), \(z\), \(t\) axes is spread out on one space; any behavior on a sphere should be confined to that sphere, and we call it Z space.
+
+\(Z_x\) represents the Z space on the \(x\) axis: countless \(x\) axes compose the figure, while a single \(x\) axis is undefined. Although countless lines can also form a solid, \(x\) still depends on the others, and similarly for the other axes.
+
+\(k_x\) is \(\Delta_+\) of \(Z_x\), and inverting it requires the summation sign:
+
+\begin{equation}
+\sum_{n=1}^{x}k_{xn}a=Z_x
+\end{equation}
+
+where \(x\) is how many \(k_{xn}a\) the Z space along \(x\) contains.
+
+You also need to know that the change at each coordinate and each point need not be the same; spacetime is not always Euclidean.
+
+Imagine a line grazing a circle; at the point of contact the change of \(a\) is \(k_x\), and then many lines are shot over to cover every place, all along the \(x\) axis.
+
+There is no boundary in the sense that \(n\), \(n+1\) become undefined. Take the simplest sphere: it is a four-dimensional sphere, so it has no boundary, because even if you walk to its end and take one more step you simply return to the start.
+
+Those unfolded pictures of the universe are essentially 3+1 dimensions turned into 2+1, so after unfolding they are not the original, because they went from having no boundary to having one.
+
+If there is purely a change on the \(z\) axis, the space has only the \(z\) axis, that is, it is one-dimensional.
+
+The complete Z space should contain all axes within that dimension.
+
+Also, I have a conjecture: there are two shortest segments between two points, except in absolute vacuum.
+
+Since it is not absolute vacuum, there must be energy, hence spacetime curves. Suppose that before curving there are points \(a\) and \(b\), unaffected by the curvature; then from \(a\) to \(b\) there is the straight line that jumps over the curved spacetime and the line that follows the curvature, and both are shortest.
+
+But these two segments share a property: you cannot find negative segments corresponding to them that cancel them. We call the part that jumps over spacetime \(s\); then its energy cannot be simply the known segment times some constant, but the sum of the known segment and \(s\) times some constant.
+
+\section{Matrix with \(i\)}
+
+Here we assume one situation at one point, and only one point:
+
+\begin{align*}
+k_x &= 3+k_yi\\
+k_y &= 24+k_x\\
+k_z &= e^i\\
+k_t &= e^i
+\end{align*}
+
+\(\mathbf{k}^4\) is written as a matrix:
+
+\begin{equation}
+\mathbf{k}^4=
+\begin{pmatrix}
+3 & i & 0 & 0\\
+1 & 24 & 0 & 0\\
+0 & 0 & e^i & 0\\
+0 & 0 & 0 & e^i
+\end{pmatrix}
+\end{equation}
+
+This matrix is non-Hermitian.
+
+Let me state first why I use forward differences rather than backward ones: the backward difference fails at the starting point while the forward one fails at the boundary, and if the starting point \(x-a\) equals the boundary \(n\) while the starting point \(n+a\) equals the starting point \(x\), then the difference between the two is small.
+
+\section{Weak force}
+
+Currently cannot write it out.
+
+\section{Electromagnetic force}
+
+Same as the weak force.
+
+\section{The minimal action in 3+1 dimensions}
+
+\begin{equation}
+\mathcal{Z}=\operatorname{Re}\left(\sum_i\left[\frac{1}{2}\left(\Delta_t\mathbf{k}\right)^2p^2-\frac{1}{2}\mathbf{k}^2p^2s^2\right]a^4
+-\sum_i\sum_n\frac{V(a_r)}{\hat w}\cdot a^4\cdot\mathbf{k}^4
++\sum_i\sum_n\frac{\chi\rho_n}{b}\cdot a^4\cdot\mathbf{k}^4_n\right)
+\end{equation}
+
+\(p\) is a constant and \(s\) was mentioned earlier. The \(\mathbf{k}\) in the minuend and subtrahend are dimensionless; \(\Delta_t\mathbf{k}\) is the change over a time interval, not a forward difference; \(\hat w=1\) (energy).
+
+\section{Nuclear force}
+
+Before this, several basic conjectures of ZGFT must be understood.
+
+(1) The distance between any two objects is at minimum \(A\) (we assume \(A=\mathbf{k}^4a\)).
+
+(2) If the distance between two objects is smaller than \(A\), or a force tries to make it smaller than \(A\), an opposing force resists.
+
+Now imagine two particles, \(a\) and \(b\), separated by \(a\) metres. To make \(a\) approach \(b\) and break through \(a\) metres, we must give \(a\) energy. Giving energy curves space, and in curved space the path can only follow geodesics, which increases the distance. Express it as an inequality:
+
+\begin{equation}
+\delta x_{\mathrm{force}}\le\delta x_{\mathrm{curvature}},
+\qquad
+\delta x_{\mathrm{force}}=\frac{Fa^2}{2mc^2},\quad
+\delta x_{\mathrm{curvature}}=\frac{Fa^2}{E_{\max}}
+\end{equation}
+
+\(a\) is taken as the Planck distance, but it is not fixed.
+
+From this we obtain the total potential as the sum of three terms:
+
+\begin{equation}
+V(a_r)=V_{(0)}(a_r)+V_{(1)}(a_r)+V_{(2)}(a_r)
+\end{equation}
+
+First term, uniform expansion/contraction (scalar component):
+
+\begin{equation}
+V_{(0)}(a_r)=-\frac{A\,e^{-a_r/S_0}}{a_r}
+\end{equation}
+
+Second term, twist (vector component):
+
+\begin{equation}
+V_{(1)}(a_r)=-B\left(\boldsymbol{\sigma}_1\!\cdot\!\boldsymbol{\sigma}_2\right)\frac{e^{-a_r/S_1}}{a_r}
+\end{equation}
+
+Third term, shear (tensor component, two modes):
+
+\begin{equation}
+V_{(2)}(a_r)=S_{12}\left[C_1T(a_r;R_1)+C_2T(a_r;R_2)\right]
+\end{equation}
+
+Shape function:
+
+\begin{equation}
+T(a_r;R)=\frac{1}{x}\left(1+\frac{3}{x}+\frac{3}{x^2}\right)e^{-x}\left[1-e^{-(a_r/R_c)^2}\right],\qquad x=\frac{a_r}{R}
+\end{equation}
+
+Quadrupole operator:
+
+\begin{equation}
+S_{12}=3(\boldsymbol{\sigma}_1\!\cdot\!\hat a_{rr})(\boldsymbol{\sigma}_2\!\cdot\!\hat a_{rr})-(\boldsymbol{\sigma}_1\!\cdot\!\boldsymbol{\sigma}_2)
+\end{equation}
+
+\begin{equation}
+\hat a_{rr}=\frac{\mathbf{a}_r}{a_r}
+\end{equation}
+
+\begin{center}
+\begin{tabular}{lll}
+\hline
+parameter & value & component \\
+\hline
+\(A\) & \(143.46\ \mathrm{MeV\cdot fm}\) & scalar coupling \\
+\(S_0\) & \(0.7834\ \mathrm{fm}\) & scalar range \\
+\(B\) & \(18.988\ \mathrm{MeV\cdot fm}\) & vector coupling \\
+\(S_1\) & \(0.9454\ \mathrm{fm}\) & vector range \\
+\(C_1\) & \(-9.222\ \mathrm{MeV}\) & tensor mode 1 \\
+\(R_1\) & \(1.4852\ \mathrm{fm}\) & tensor mode 1 range \\
+\(C_2\) & \(1544.7\ \mathrm{MeV}\) & tensor mode 2 \\
+\(R_2\) & \(0.2820\ \mathrm{fm}\) & tensor mode 2 range \\
+\hline
+\end{tabular}
+\end{center}
+
+Fixed: \(r_{\min}=0.357\,\mathrm{fm}\), \(R_c=0.55\,\mathrm{fm}\).
+
+\section{Lagrangian density at this stage}
+
+\begin{equation}
+L=\frac{1}{2}\left(\Delta_t\mathbf{k}\right)^2p^2
+-\frac{1}{2}p^2s^2\left[a^2\left(\Delta_+\mathbf{k}\right)^2+\kappa^2\mathbf{k}^2\right]
++\left(\frac{\chi\rho}{b}\right)\cdot\mathbf{k}
+\end{equation}
+
+where \(\kappa=\mu a\) (dimensionless) and \(\mu\) is the mass of the field (\(1/\)length).
+
+\begin{equation}
+\mathcal{Z}=\operatorname{Re}\left(\sum_i\sum_n L\cdot a^4\cdot\mathbf{k}^4_n\right)
+\end{equation}
+
+\vspace{2em}
+\noindent\textbf{Declaration}
+
+The core ideas and core formulas of this work were proposed by me (Ziqi Zhi); AI only assisted in refining the derivations, calculations and typesetting. This work is made by me, with thanks to DeepSeek AI.
+
+\vspace{1em}
+\noindent Ziqi Zhi\quad 2026
+
+\end{document}
