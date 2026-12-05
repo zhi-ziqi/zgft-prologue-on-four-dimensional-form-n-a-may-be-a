@@ -7,12 +7,11 @@
 ### Abstract
 
 ZGFT (Ziqi Geometry Field Theory) proposes a framework based on discrete
-spacetime and a complex stretch matrix. The current V5 edition compares its
-gravitational field with general relativity across different regimes and
-describes nuclear, tensor, and spin-coupling forces within the same matrix
-framework. Earlier files are retained for version history. The theory and
-numerical results are claims of the proposed model and have not been
-independently validated.
+spacetime and a complex stretch matrix. The current V5.1 edition includes
+Chinese and English manuscripts, a three-regime gravity comparison, and
+eight-parameter and prediction-check scripts. V5 and earlier releases are
+retained for version history. The theory and numerical results are claims of
+the proposed model and have not been independently validated.
 
 **Keywords:** discrete spacetime; complex stretch matrix; finite differences;
 gravity; comparison with general relativity; nuclear force; tensor force;
@@ -23,7 +22,12 @@ spin coupling
 | File | Description |
 |---|---|
 | `README.md` | Chinese README |
-| `releases/v5/ZGFT_CN.tex`, `releases/v5/ZGFT_EN.tex` | V5 Chinese and English manuscripts |
+| `releases/v5.1/ZGFT_CN.tex`, `releases/v5.1/ZGFT_EN.tex` | V5.1 Chinese and English manuscripts |
+| `releases/v5.1/ZGFT.pdf`, `releases/v5.1/ZGFT_EN.pdf` | V5.1 Chinese and English paper PDFs |
+| `releases/v5.1/ZGFT_几何八参.py` | V5.1 geometry eight-parameter script |
+| `releases/v5.1/ZGFT_真预测检验.py` | V5.1 prediction-check script |
+| `releases/v5.1/ZGFT_引力三区.py`, `releases/v5.1/ZGFT_引力三区对比.png` | V5.1 gravity-regime script and figure |
+| Other files in `releases/v5.1/` | V5.1 paper figures and related materials |
 | `releases/v5/ZGFT.pdf`, `releases/v5/ZGFT_EN.pdf` | V5 Chinese and English paper PDFs (the English PDF is named `ZGFT.E N.pdf` on Zenodo) |
 | `releases/v5/ZGFT_引力三区.py` | V5 gravitational-regime calculation script |
 | `releases/v5/ZGFT_对比图.py` | V5 data-comparison plotting script |
@@ -101,7 +105,8 @@ CC BY 4.0
 
 | Version | Description | DOI |
 |---|---|---|
-| **V5 (current, 2026-12-03)** | Current release | [10.5281/zenodo.24774866](https://doi.org/10.5281/zenodo.24774866) |
+| **V5.1 (current, 2026-12-05)** | Current release | [10.5281/zenodo.24853813](https://doi.org/10.5281/zenodo.24853813) |
+| **V5 (previous, 2026-12-03)** | Earlier release | [10.5281/zenodo.24774866](https://doi.org/10.5281/zenodo.24774866) |
 | **v4.9 (previous, 2026-11-28)** | Earlier release | [10.5281/zenodo.24615368](https://doi.org/10.5281/zenodo.24615368) |
 | **v4.5 (previous, 2026-11-22)** | Earlier release | [10.5281/zenodo.24433229](https://doi.org/10.5281/zenodo.24433229) |
 
