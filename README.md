@@ -7,9 +7,9 @@
 ### 摘要
 
 ZGFT（治梓琪几何场论）提出一种以离散时空和复数伸缩矩阵为基础的理论框架。当前版本
-为 V5.1，包含中英文论文、引力三区比较，以及八参数和真预测检验脚本；仓库也保留 V5
-及更早版本，便于区分和追溯。文中理论与数值结果属于作者提出的模型，尚不代表已由独立
-研究验证。
+为 V5.12，讨论引力与广义相对论在不同区域的比较，以及由矩阵形变描述的核力、自旋耦合
+和张量力；仓库也保留 V5.1 及更早版本，便于区分和追溯。文中理论与数值结果属于作者提出
+的模型，尚不代表已由独立研究验证。
 
 **关键词：** 离散时空；复数伸缩矩阵；有限差分；引力场；广义相对论比较；核力；张量力；自旋耦合
 
@@ -28,7 +28,13 @@ independently validated.
 | File | Description |
 |---|---|
 | `README_EN.md` | English README |
-| `releases/v5.1/ZGFT_CN.tex`, `releases/v5.1/ZGFT_EN.tex` | V5.1 中英文论文稿 |
+| `releases/v5.12/ZGFT_CN.tex`, `releases/v5.12/ZGFT_EN.tex` | V5.12 中英文论文稿 |
+| `releases/v5.12/ZGFT.pdf`, `releases/v5.12/ZGFTCH.pdf` | V5.12 论文 PDF |
+| `releases/v5.12/ZGFT_重拟合.py` | V5.12 重拟合脚本 |
+| `releases/v5.12/ZGFT_对比图.py` | V5.12 数据对比图生成脚本 |
+| `releases/v5.12/ZGFT_引力三区.py`, `releases/v5.12/ZGFT_引力三区对比.png` | V5.12 引力三区脚本与图 |
+| `releases/v5.12/ZGFT_数据对比图.png` | V5.12 数据对比图 |
+| `releases/v5.1/ZGFT_CN.tex`, `releases/v5.1/ZGFT_EN.tex` | V5.1 中英文论文稿（历史版本） |
 | `releases/v5.1/ZGFT.pdf`, `releases/v5.1/ZGFT_EN.pdf` | V5.1 中文与英文论文 PDF |
 | `releases/v5.1/ZGFT_几何八参.py` | V5.1 几何八参数脚本 |
 | `releases/v5.1/ZGFT_真预测检验.py` | V5.1 真预测检验脚本 |
@@ -91,7 +97,7 @@ Comparison curve: Malfliet–Tjon potential
 
 ## Build
 
-Compile the current V5 manuscripts from `releases/v5/`:
+Compile the current V5.12 manuscripts from `releases/v5.12/`:
 
     xelatex ZGFT_CN.tex
     xelatex ZGFT_EN.tex
@@ -106,7 +112,8 @@ CC BY 4.0
 
 | 版本 | 说明 | DOI |
 |---|---|---|
-| **V5.1（当前版，2026-12-05）** | 当前发布版本 | [10.5281/zenodo.24853813](https://doi.org/10.5281/zenodo.24853813) |
+| **V5.12（当前版，2026-12-10）** | 当前发布版本 | [10.5281/zenodo.25050336](https://doi.org/10.5281/zenodo.25050336) |
+| **V5.1（旧版，2026-12-05）** | 早期发布版本 | [10.5281/zenodo.24853813](https://doi.org/10.5281/zenodo.24853813) |
 | **V5（旧版，2026-12-03）** | 早期发布版本 | [10.5281/zenodo.24774866](https://doi.org/10.5281/zenodo.24774866) |
 | **v4.9（旧版，2026-11-28）** | 早期发布版本 | [10.5281/zenodo.24615368](https://doi.org/10.5281/zenodo.24615368) |
 | **v4.5（旧版，2026-11-22）** | 早期发布版本 | [10.5281/zenodo.24433229](https://doi.org/10.5281/zenodo.24433229) |
