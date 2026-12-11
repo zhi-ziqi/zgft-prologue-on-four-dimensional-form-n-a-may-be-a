@@ -7,11 +7,12 @@
 ### Abstract
 
 ZGFT (Ziqi Geometry Field Theory) proposes a framework based on discrete
-spacetime and a complex stretch matrix. The current V5.1 edition includes
-Chinese and English manuscripts, a three-regime gravity comparison, and
-eight-parameter and prediction-check scripts. V5 and earlier releases are
-retained for version history. The theory and numerical results are claims of
-the proposed model and have not been independently validated.
+spacetime and a complex stretch matrix. The current V5.12 edition discusses
+comparisons between its gravity model and general relativity across different
+regimes, along with nuclear, spin-coupling, and tensor forces described through
+matrix deformations. V5.1 and earlier releases are retained for version
+history. The theory and numerical results are claims of the proposed model
+and have not been independently validated.
 
 **Keywords:** discrete spacetime; complex stretch matrix; finite differences;
 gravity; comparison with general relativity; nuclear force; tensor force;
@@ -22,7 +23,13 @@ spin coupling
 | File | Description |
 |---|---|
 | `README.md` | Chinese README |
-| `releases/v5.1/ZGFT_CN.tex`, `releases/v5.1/ZGFT_EN.tex` | V5.1 Chinese and English manuscripts |
+| `releases/v5.12/ZGFT_CN.tex`, `releases/v5.12/ZGFT_EN.tex` | V5.12 Chinese and English manuscripts |
+| `releases/v5.12/ZGFT.pdf`, `releases/v5.12/ZGFTCH.pdf` | V5.12 paper PDFs |
+| `releases/v5.12/ZGFT_重拟合.py` | V5.12 refitting script |
+| `releases/v5.12/ZGFT_对比图.py` | V5.12 data-comparison plotting script |
+| `releases/v5.12/ZGFT_引力三区.py`, `releases/v5.12/ZGFT_引力三区对比.png` | V5.12 gravity-regime script and figure |
+| `releases/v5.12/ZGFT_数据对比图.png` | V5.12 data-comparison figure |
+| `releases/v5.1/ZGFT_CN.tex`, `releases/v5.1/ZGFT_EN.tex` | V5.1 Chinese and English manuscripts (historical) |
 | `releases/v5.1/ZGFT.pdf`, `releases/v5.1/ZGFT_EN.pdf` | V5.1 Chinese and English paper PDFs |
 | `releases/v5.1/ZGFT_几何八参.py` | V5.1 geometry eight-parameter script |
 | `releases/v5.1/ZGFT_真预测检验.py` | V5.1 prediction-check script |
@@ -90,7 +97,7 @@ The comparison curve uses the Malfliet–Tjon potential
 
 ## Build
 
-Compile the current V5 manuscripts from `releases/v5/`:
+Compile the current V5.12 manuscripts from `releases/v5.12/`:
 
     xelatex ZGFT_CN.tex
     xelatex ZGFT_EN.tex
@@ -105,7 +112,8 @@ CC BY 4.0
 
 | Version | Description | DOI |
 |---|---|---|
-| **V5.1 (current, 2026-12-05)** | Current release | [10.5281/zenodo.24853813](https://doi.org/10.5281/zenodo.24853813) |
+| **V5.12 (current, 2026-12-10)** | Current release | [10.5281/zenodo.25050336](https://doi.org/10.5281/zenodo.25050336) |
+| **V5.1 (previous, 2026-12-05)** | Earlier release | [10.5281/zenodo.24853813](https://doi.org/10.5281/zenodo.24853813) |
 | **V5 (previous, 2026-12-03)** | Earlier release | [10.5281/zenodo.24774866](https://doi.org/10.5281/zenodo.24774866) |
 | **v4.9 (previous, 2026-11-28)** | Earlier release | [10.5281/zenodo.24615368](https://doi.org/10.5281/zenodo.24615368) |
 | **v4.5 (previous, 2026-11-22)** | Earlier release | [10.5281/zenodo.24433229](https://doi.org/10.5281/zenodo.24433229) |
