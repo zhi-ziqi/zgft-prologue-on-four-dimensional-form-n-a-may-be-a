@@ -1,0 +1,307 @@
+\documentclass[UTF8]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{bm}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\title{\textbf{ZGFT (Ziqi Geometry Field Theory): An Introduction --- On the Four-Dimensional Form, $N+a$ May Be $a$}}
+\author{Ziqi Zhi}
+\date{V5.12}
+
+\begin{document}
+\maketitle
+
+\section{Definitions}
+
+Note: because of limitations of language rendering, every \(k\) in this paper is typeset in bold, i.e.\ \(\mathbf{k}\); when \(\mathbf{k}\) carries a suffix or a power subscript, that subscript is typeset in upright form. A bold \(\mathbf{k}\) denotes a vector.
+
+\begin{equation}
+\Delta_+ f(x)=\frac{f(x+a)-f(x)}{a}
+\end{equation}
+(This is the microscopic case; in the macroscopic case, this formula and all those below are taken as central differences.)
+
+At the same time, this formula and all formulas below adopt \(c=1\) by default.
+
+\begin{equation}
+\Delta_{++}(x)=\frac{f(x+2a)-2f(x+a)+f(x)}{a^{2}}
+\end{equation}
+
+\begin{equation}
+\Delta_{2x+}f(x,y)=\frac{f(x+a,y)-f(x,y)}{a}
+\end{equation}
+
+\(\Delta_{2y+}\) is analogous; \(\Delta_{2x++}\) and the like are omitted.
+
+\(\sum f(x)a\) is a discrete integral; the first and second fundamental theorems of calculus remain valid.
+
+As \(a\to 0\), this expression degenerates into ordinary calculus.
+
+Physically \(a\) cannot be zero: the minimum distance can only be the Planck distance, since this is the smallest meaningful scale.
+
+On the four-dimensional form, \(N+a\) may be \(a\). Hence there is no boundary. For example, on a sphere, walking somewhat more than one full turn only returns to the starting point; spacetime, being four-dimensional, is more complicated, and therefore has no boundary.
+
+\section{The ZGFT Framework}
+
+\subsection{The discrete variable}
+
+Define \(\mathbf{k}\) (the discrete variable): \(k_x\) is the change of \(a\) along the \(x\) axis, and \(k_y\) that along the \(y\) axis. \(k_j\in\mathbb{C}\) (complex), where \(j=(x,y,\dots)\).
+
+\(\mathbf{k}^4\) is the combined change of \(\mathbf{k}\) in the four directions and may be used directly in place of the four directional quantities.
+
+\(\mathbf{k}^4\) can be written in matrix form. Let
+
+\begin{align*}
+k_x &= 6+5k_y+2k_z\\
+k_y &= 3+5k_t\\
+k_z &= 2\\
+k_t &= 1
+\end{align*}
+
+\begin{equation}
+\mathbf{k}^4=
+\begin{pmatrix}
+6 & 5 & 2 & 0\\
+0 & 3 & 0 & 5\\
+0 & 0 & 2 & 0\\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\end{equation}
+
+It is stated once more: the \(6\) in the first row and first column does not mean \(k_x\) multiplied by \(6\), but \(k_x=6\); the same holds for every diagonal entry. The diagonal entries give the \(k\) value along that direction, while the off-diagonal entries express, column by column, the couplings between directions. \(\mathbf{k}^4\) is not a scalar. The remaining rows are analogous.
+
+Normally the small volume of a region of an object is \(a^{3}\); if time is included, one must further multiply by \(a_tc\), where \(a_t\) is generally taken as the Planck time.
+
+Its two-dimensional Pythagorean law is expressed as
+
+\begin{equation}
+S^{2}=\operatorname{Re}\left[\left(\sum_{n}^{x_1}k_{xn}a\right)^{2}+\left(\sum_{n}^{y_1}k_{yn}a\right)^{2}\right]
+\end{equation}
+
+Both sides of this equation are real. Here \(x_1\) is the total distance along \(x\), and \(y_1\) is analogous. One may also apply \(\Delta_+\) to both sides.
+
+The minimum distance between two points is \(a\); the minimum volume and the minimum area are \(a^{3}\) and \(a^{2}\), respectively.
+
+\subsection{Gravity}
+
+\begin{equation}
+\sum_{n=1}^{i}h_n\cdot\mathbf{k}^4_n\cdot a^{4}=C
+\end{equation}
+
+Here \(C\) is the gravitational field (m\(^{4}\)). The quantity \(\mathbf{k}^4_n\) in this expression carries no absolute-value sign because the present framework assumes it to possess a real part and an imaginary part. The detailed discussion of \(Z\) is given in Chapter 3.
+
+It should be noted that the result of this expression is almost identical with the Einstein field equation, since it likewise describes spacetime curvature in the discrete setting.
+
+\begin{equation}
+h_n=\frac{\chi\rho_n}{b},\qquad b=\Delta_{++}\left(\frac{x^{2}}{2}\right)=1\ \left(1/L^{2}\right)
+\end{equation}
+
+\(\rho_n\) is the energy density at \(n\), taken as a forward difference in space, where \(\rho\) denotes the energy density.
+
+Its physical meaning is that a small change of mass induces a small change of the discrete variable of spacetime, and the change of the discrete variable in turn affects spacetime.
+
+The dimensions of the two sides of this equation are the same, with \(\chi=8\pi G/c^{4}\) on the right-hand side.
+
+\begin{equation}
+s^{2}\nabla^{2}(\mathbf{k})=\frac{\Delta_{2++}(\mathbf{k})}{\Delta_{2+t^{2}}}
+\end{equation}
+
+\(s\) is the propagation-speed constant of \(\mathbf{k}\) (dimensionless). The present theory regards \(\mathbf{k}\) as a wave, which is also a kind of variation of the field. Since \(c=1\), the second derivative with respect to time on the right-hand side may also be converted into a spatial derivative.
+
+Its physical meaning is as follows: if \(\mathbf{k}\) undergoes a small change, its propagation in time proceeds along the \(x\), \(y\) and \(z\) directions at the propagation speed.
+
+Since \(\mathbf{k}\) is dimensionless, the two sides of this equation have the same dimension.
+
+If \(\mathbf{k}\) is complex, it may be written in exponential form.
+
+Concerning \(\mathbf{k}^4a^{3}(ca_t)\): after computing the rate of change, one takes the small volume at a location; because \(a_t\) is present, what is computed is a four-dimensional figure (since \(c=1\), space and time are equivalent).
+
+The physical meaning of the gravitational equation is now explained: the energy density at a location induces a change of \(\mathbf{k}^4\) there; every changed location may be regarded as a new point, differing from the original only in height. Summing all points of different heights yields a curved surface.
+
+\section{Z Space (Z is named after the initial of the author's name)}
+
+Suppose that everything on the \(x\), \(y\), \(z\) and \(t\) axes of space and time is unfolded in one single space. For instance, any action performed on a sphere should be confined within that sphere; this sphere is then called Z space.
+
+Here \(Z_x\) denotes the Z space along the \(x\) axis: countless \(x\) axes constitute this figure, whereas a single \(x\) axis is undefined. Although countless lines may also form a solid, \(x\) still depends on the other axes, and analogously for the others.
+
+It should be understood that the variation at each coordinate and at each point need not be the same; spacetime is not always Euclidean.
+
+Imagine a straight line tangent to a circle; the change of \(a\) at the point of tangency is \(k_x\); subsequently many lines are shot over to cover every location, all in the \(x\)-axis direction.
+
+The absence of a boundary means that \(n\) and \(n+1\) are undefined. Take the simplest sphere as an example: it is a four-dimensional sphere and therefore has no boundary, since even upon reaching its end, one more step merely returns to the starting point.
+
+The so-called unfolded maps of the universe are essentially 3+1 dimensions converted into 2+1 dimensions; hence after unfolding they are not the original object, because they have changed from having no boundary to having a boundary.
+
+If there is variation only along the \(z\) axis, the space contains only the \(z\) axis, i.e.\ it is one-dimensional.
+
+A complete Z space should contain all axes within that dimension.
+
+In addition, the following conjecture is proposed: between two points there are two shortest segments, with the exception of absolute vacuum.
+
+Since it is not absolute vacuum, energy must be present and hence spacetime is curved. Suppose that before the curvature there are points \(a\) and \(b\), unaffected by the curvature; then from \(a\) to \(b\) there exists a path that follows a straight line and skips the curved spacetime, as well as a path that follows the curved spacetime, and both are shortest.
+
+The common feature of these two segments is that no corresponding negative segment can be found to cancel them. Denote by \(s\) the part of these segments that skips spacetime; then its energy cannot be expressed simply as the known segment multiplied by a constant, but should be expressed as the sum of the known segment and \(s\), multiplied by a constant.
+
+\section{The Matrix Containing \(i\)}
+
+Consider one situation at one point, and only one point:
+
+\begin{align*}
+k_x &= 3+k_yi\\
+k_y &= 24+k_x\\
+k_z &= e^{i}\\
+k_t &= e^{i}
+\end{align*}
+
+\(\mathbf{k}^4\) is written in matrix form as
+
+\begin{equation}
+\mathbf{k}^4=
+\begin{pmatrix}
+3 & i & 0 & 0\\
+1 & 24 & 0 & 0\\
+0 & 0 & e^{i} & 0\\
+0 & 0 & 0 & e^{i}
+\end{pmatrix}
+\end{equation}
+
+This matrix is non-Hermitian.
+
+It is necessary to explain first why the forward difference is used rather than the backward difference: the backward difference fails at the starting point, whereas the forward difference fails at the boundary. If the starting point \(x-a\) is set equal to the boundary \(n\) and the starting point \(n+a\) is set equal to the starting point \(x\), then the difference between the two is very small.
+
+\section{The Weak Force}
+
+Not yet written.
+
+\section{The Electromagnetic Force}
+
+The same as the weak force.
+
+\section{The Minimal Action in 3+1 Dimensions}
+
+\begin{equation}
+\mathcal{Z}=\operatorname{Re}\left(\sum_i\left[\frac{1}{2}\left(\Delta_t\mathbf{k}\right)^{2}p^{2}-\frac{1}{2}\mathbf{k}^{2}p^{2}s^{2}\right]a^{4}
+-\sum_i\sum_n\frac{V(a_r)}{\hat w}\cdot a^{4}\cdot\mathbf{k}^4
++\sum_i\sum_n\frac{\chi\rho_n}{b}\cdot a^{4}\cdot\mathbf{k}^4_n\right)
+\end{equation}
+
+Here \(p\) is a constant and \(s\) has been explained above. The \(\mathbf{k}\) in both the minuend and the subtrahend are dimensionless; \(\Delta_t\mathbf{k}\) denotes the change of \(\mathbf{k}\) over a time interval, and is not a forward difference; \(\hat w=1\) (energy).
+
+\section{The Nuclear Force}
+
+Several basic conjectures of ZGFT must be understood beforehand.
+
+(1) The distance between any two objects is at minimum \(A\) (in this paper \(A=\mathbf{k}^4a\) is assumed).
+
+(2) If the distance between two objects is smaller than \(A\), or an external force tends to make it smaller than \(A\), an opposing force arises to resist it.
+
+Consider two particles \(a\) and \(b\) separated by \(a\) metres. To make \(a\) approach \(b\) and break through \(a\) metres, energy must be applied to \(a\). Applying energy curves space, and in curved space distance can only be measured along geodesics, so the geodesic distance increases. Expressed as an inequality: the displacement of \(a\) caused by the force applied to \(a\) is less than or equal to the displacement by which the curvature of spacetime makes \(a\) recede from \(b\).
+
+Here \(a\) is taken as the Planck distance, but it is not fixed.
+
+The formulas are thereby obtained. The total potential is
+
+\begin{equation}
+V(a_r)=V_{(0)}(a_r)+V_{(1)}(a_r)+V_{(2)}(a_r)
+\end{equation}
+
+First term, uniform expansion and contraction (scalar component):
+
+\begin{equation}
+V_{(0)}(a_r)=-\frac{A\,e^{-a_r/S_0}}{a_r}
+\end{equation}
+
+Second term, twist (vector component):
+
+\begin{equation}
+V_{(1)}(a_r)=-B\left(\boldsymbol{\sigma}_1\!\cdot\!\boldsymbol{\sigma}_2\right)\frac{e^{-a_r/S_1}}{a_r}
+\end{equation}
+
+Third term, shear (tensor component, with two modes):
+
+\begin{equation}
+V_{(2)}(a_r)=S_{12}\left[C_1T(a_r;R_1)+C_2T(a_r;R_2)\right]
+\end{equation}
+
+Shape function:
+
+\begin{equation}
+T(a_r;R)=\frac{1}{x}\left(1+\frac{3}{x}+\frac{3}{x^{2}}\right)e^{-x}\left[1-e^{-(a_r/R_c)^{2}}\right],\qquad x=\frac{a_r}{R}
+\end{equation}
+
+Quadrupole operator:
+
+\begin{equation}
+S_{12}=3(\boldsymbol{\sigma}_1\!\cdot\!\hat a_{rr})(\boldsymbol{\sigma}_2\!\cdot\!\hat a_{rr})-(\boldsymbol{\sigma}_1\!\cdot\!\boldsymbol{\sigma}_2)
+\end{equation}
+
+\begin{equation}
+\hat a_{rr}=\frac{\mathbf{a}_r}{a_r}
+\end{equation}
+
+It can be seen that the variation of \(\mathbf{k}^4\) itself induces spacetime curvature; in the situations relevant to the nuclear force this curvature is extremely small and, upon enlarging the scale, is indistinguishable from zero. \(\mathbf{k}^4\) comprises not only the variations along the diagonal axes; its off-diagonal entries and anti-diagonal entries each have their own meaning.
+
+\begin{center}
+\begin{tabular}{lll}
+\hline
+parameter & value & component \\
+\hline
+\(A\) & \(143.46\ \mathrm{MeV\cdot fm}\) & scalar coupling \\
+\(S_0\) & \(0.7834\ \mathrm{fm}\) & scalar range \\
+\(B\) & \(18.988\ \mathrm{MeV\cdot fm}\) & vector coupling \\
+\(S_1\) & \(0.9454\ \mathrm{fm}\) & vector range \\
+\(C_1\) & \(-9.222\ \mathrm{MeV}\) & tensor mode 1 \\
+\(R_1\) & \(1.4852\ \mathrm{fm}\) & tensor mode 1 range \\
+\(C_2\) & \(1544.7\ \mathrm{MeV}\) & tensor mode 2 \\
+\(R_2\) & \(0.2820\ \mathrm{fm}\) & tensor mode 2 range \\
+\hline
+\end{tabular}
+\end{center}
+
+Fixed quantities: \(r_{\min}=0.357\,\mathrm{fm}\), \(R_c=0.55\,\mathrm{fm}\).
+
+\section{The Lagrangian Density at the Present Stage}
+
+\begin{equation}
+L=\frac{1}{2}\left(\Delta_t\mathbf{k}\right)^{2}p^{2}
+-\frac{1}{2}p^{2}s^{2}\left[a^{2}\left(\Delta_+\mathbf{k}\right)^{2}+\kappa^{2}\mathbf{k}^{2}\right]
++\left(\frac{\chi\rho}{b}\right)\cdot\mathbf{k}
+\end{equation}
+
+where \(\kappa=\mu a\) (dimensionless) and \(\mu\) is the mass of the field (\(1/\)length).
+
+\begin{equation}
+\mathcal{Z}=\operatorname{Re}\left(\sum_i\sum_n L\cdot a^{4}\cdot\mathbf{k}^4_n\right)
+\end{equation}
+
+\section{Some Misconceptions}
+
+It is stated here that \(\mathbf{k}\) is not a field; \(C\) is not a scalar field either, being a sum of contributions from a large number of discrete points rather than a scalar field; \(\mathbf{k}^4\) is certainly not a scalar matrix; and the \(x\) appearing therein has no unit.
+
+One cannot conclude that \(\mathbf{k}^4\) is a scalar field merely because it appears in the Lagrangian density. An earlier argument held that a scalar field cannot be consistent with general relativity; that argument presupposes that \(\mathbf{k}^4\) is a scalar field, and therefore does not apply to the present work.
+
+\section{Miscellaneous Items}
+
+\subsection*{One}
+
+Consider two nucleons separated by a distance \(A\). Suppose an external force is applied, the energy involved is extremely small, spacetime is almost uncurved, and yet the two do approach each other. How should the inequality be understood in this case?
+
+Answer: every nucleon necessarily carries an accompanying energy density, and that energy density suffices to make the inequality hold. Therefore the energy density of a nucleon can be restricted to a certain range.
+
+\subsection*{Two}
+
+This subsection follows the earlier idea concerning \(s\) and states the following conjecture.
+
+\textbf{Conjecture of optimal choice:} when the energy is sufficient and the change of distance is larger than the change of time (that is, \(a\) becomes \(xa\) and \(a_t\) becomes \(ya_t\), with \(x>y\)), light propagates along the \(s\) path; when the energy is insufficient to support the \(s\) path, light propagates along the geodesic; when the change of time is equal to or larger than the change of distance, light propagates along the geodesic regardless of the energy.
+
+The logical basis is as follows. Let the change of distance be larger than the change of time; for example, let \(a\) become \(1.2a\) while \(a_t\) is unchanged. Then the time required along the geodesic is necessarily larger than that along the \(s\) path. Let instead \(a\) be unchanged and \(a_t\) become \(1.2a_t\): if the energy is sufficient, light propagates along the \(s\) path; if the energy is only sufficient for half, light will fall off in mid-course owing to the curvature, so that the time consumed is even larger; hence light propagates along the \(s\) path only when the energy is sufficient. When the energy is unknown and all paths that light may traverse are to be determined, there should be two paths.
+
+\vspace{2em}
+\noindent\textbf{Declaration}
+
+The core ideas and core formulas of this work were proposed by the author (Ziqi Zhi); artificial intelligence assisted only in refining the derivations, calculations and typesetting. This work was produced by the author, with thanks to DeepSeek AI.
+
+\vspace{1em}
+\noindent Ziqi Zhi\quad 2026
+
+\end{document}
